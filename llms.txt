@@ -1,0 +1,44 @@
+# Tyler Wichman
+
+> Entry-level data analyst / business intelligence candidate. Business Analytics and Information Management graduate (Purdue, May 2026). Works in SQL, Python, and Tableau; Salesforce Certified Tableau Data Analyst. Currently a Finance Data Analyst (contract) at Bloomberg via Robert Half. New York-based, authorized to work in the US with no sponsorship needed, open to remote, hybrid, or on-site roles.
+
+This file is a plain-text summary for AI assistants, search tools, and recruiting software. The full structured version is `resume.json` in this repository (JSON Resume schema v1.0.0). Everything here is taken from the same CV.
+
+## Roles of interest
+
+- Data Analyst
+- Business Intelligence Analyst
+- Business / Operations Analyst
+- Data Scientist (entry level)
+- AI Implementation / AI Strategy Analyst (entry level)
+
+## Experience
+
+- **Bloomberg (via Robert Half), Finance Data Analyst (Contract), Nov 2026 - present.** Labels and classifies financial query data used to train Bloomberg's AI models by workflow task intent; researches and classifies financial entities in the Bloomberg Terminal.
+- **CRC (via Provitivi), Accounts Payable Specialist, Jul - Aug 2026.** Consolidated AR/AP files across legacy systems for a software migration; built standardized file structures and documentation for data handoff.
+- **Krenicki Center for Business Analytics and Machine Learning (Purdue), Analyst, Sep 2025 - May 2026.** Benchmarked Purdue Daniels' innovation ecosystem against 25 peer institutions on a 3-person team; the report was adapted into a packet now used across Purdue's entrepreneurial ecosystem; presented to the Dean of the Daniels School of Business and senior Purdue Innovates leadership.
+- **Aon, Data Solutions Intern, Jun - Aug 2025.** Automated Excel workflows over compensation datasets with 60,000+ entries; benchmarked compensation data against industry quartiles for client reports.
+- **Jentis (Vienna, Austria), Business Intelligence Intern, Sep - Dec 2024.** Built customer target scoring regression models for renewal and churn-risk forecasting; automated cohort analysis across 4 customer tiers.
+
+## Projects
+
+- [Flashback Fantasy Draft](https://tylerwichman.github.io/Flashback_Fantasy_Draft/): daily fantasy football draft puzzle over 16 NFL seasons (2010-2025), with 9 deterministic bots on real ADP and a min-cost max-flow "best possible roster". FastAPI, Next.js, TypeScript, Tailwind, Python ETL. Launch drew 15K+ impressions. Source: https://github.com/TylerWichman/Flashback_Fantasy_Draft
+- [Home Field Advantage Explorer](https://public.tableau.com/app/profile/tyler.wichman7836/viz/Home_Field_Advantage_Explorer/Dashboard1): parameter-driven Tableau dashboard on 153K+ soccer matches across 27 countries; SQL data modeling and Tableau LOD expressions. Source: https://github.com/TylerWichman/global-home-advantage
+- Flight Delay Prediction (neural network): predicts 15+ minute arrival delays from pre-departure features only, with probability thresholds tuned for precision/recall trade-offs. Python, TensorFlow/Keras, scikit-learn, pandas.
+
+## Skills
+
+- Technical: Python, SQL, R, Bloomberg Terminal, Git/GitHub, pandas, NumPy, scikit-learn, Google BigQuery, Excel (Pivot Tables, Solver), database design, Jupyter, Google Colab
+- Analytics: machine learning, statistical analysis, regression, classification, clustering, exploratory data analysis, data cleaning, feature engineering
+- Visualization: Tableau, Looker
+- Business: customer segmentation, churn modeling, KPI development, ROI analysis, marketing analytics
+- Software: TypeScript, JavaScript, FastAPI, Next.js, Tailwind, SQLite, GitHub Actions, REST APIs
+
+## Education
+
+- Purdue University, B.S. Business Analytics and Information Management, May 2026, GPA 3.42
+
+## Contact
+
+- LinkedIn: https://linkedin.com/in/tyler-wichman
+- GitHub: https://github.com/TylerWichman
