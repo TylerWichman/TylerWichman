@@ -1,0 +1,124 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Tyler Wichman",
+    "label": "Data Analyst / Business Intelligence Analyst",
+    "summary": "Business analytics graduate (Purdue, May 2026) with hands-on SQL, Python, and Tableau experience. Internships at Aon and Jentis plus analyst work at Purdue's Krenicki Center; currently a Finance Data Analyst (contract) at Bloomberg via Robert Half. Looking for a full-time analytics role.",
+    "location": {
+      "city": "New York",
+      "region": "NY",
+      "countryCode": "US"
+    },
+    "profiles": [
+      { "network": "LinkedIn", "username": "tyler-wichman", "url": "https://linkedin.com/in/tyler-wichman" },
+      { "network": "GitHub", "username": "TylerWichman", "url": "https://github.com/TylerWichman" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Bloomberg (via Robert Half)",
+      "position": "Finance Data Analyst (Contract)",
+      "location": "Remote",
+      "startDate": "2026-11",
+      "highlights": [
+        "Label and tag financial query data used to train Bloomberg's AI models, classifying each query by its workflow task intent.",
+        "Classify financial entities by researching them in the Bloomberg Terminal, building working fluency with its market and company data.",
+        "Apply detailed labeling guidelines and principles to make consistent, accurate classification calls on financial queries."
+      ]
+    },
+    {
+      "name": "CRC (via Provitivi)",
+      "position": "Accounts Payable Specialist",
+      "location": "Jericho, New York",
+      "startDate": "2026-07",
+      "endDate": "2026-08",
+      "highlights": [
+        "Consolidated and organized AR/AP files across legacy systems to support a software migration, ensuring data integrity and continuity through the transition.",
+        "Built standardized file structures and documentation processes to streamline data handoff and reduce migration risk."
+      ]
+    },
+    {
+      "name": "Krenicki Center for Business Analytics and Machine Learning",
+      "position": "Analyst",
+      "location": "West Lafayette, Indiana",
+      "startDate": "2025-09",
+      "endDate": "2026-05",
+      "highlights": [
+        "Benchmarked Purdue Daniels innovation ecosystem against 25 peer institutions as part of a 3-person team, combining quantitative and qualitative research.",
+        "Developed executive-ready report and PowerPoint deck synthesizing findings into prioritized recommendations; the deliverable was adapted into a brochure-style packet now in use across Purdue's entrepreneurial ecosystem.",
+        "Presented to Dean of Daniels School of Business and senior Purdue Innovates leadership, directly influencing ecosystem investment and resource allocation strategy."
+      ]
+    },
+    {
+      "name": "Aon",
+      "position": "Data Solutions Intern",
+      "location": "Norwalk, Connecticut",
+      "startDate": "2025-06",
+      "endDate": "2025-08",
+      "highlights": [
+        "Automated Excel workflows to process compensation datasets with 60,000+ entries, eliminating manual effort and ensuring accurate, client-ready data outputs.",
+        "Benchmarked compensation data against industry quartiles and produced client-ready reports that directly informed compensation strategy discussions.",
+        "Resolved client data submission issues across insurance and consulting files and collaborated with consultants across multiple offices to deliver finalized survey deliverables on schedule."
+      ]
+    },
+    {
+      "name": "Jentis",
+      "position": "Business Intelligence Intern",
+      "location": "Vienna, Austria",
+      "startDate": "2024-09",
+      "endDate": "2024-12",
+      "highlights": [
+        "Built customer target scoring regression models from scratch, strengthening predictive analytics for client renewal and churn risk forecasting.",
+        "Automated Excel cohort analysis across 4 customer tiers, geography, company size, and marketing dependency, surfacing insights on contract duration and license type performance."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Purdue University",
+      "area": "Business Analytics and Information Management",
+      "studyType": "Bachelor of Science",
+      "endDate": "2026-05",
+      "score": "3.42"
+    }
+  ],
+  "certificates": [
+    { "name": "Salesforce Certified Tableau Data Analyst", "date": "2026-09", "issuer": "Salesforce" }
+  ],
+  "projects": [
+    {
+      "name": "Flashback Fantasy Draft",
+      "url": "https://tylerwichman.github.io/Flashback_Fantasy_Draft/",
+      "description": "Daily fantasy football draft puzzle spanning 16 NFL seasons (2010-2025). Players snake-draft a 12-man roster from a ~575-player pool against 9 deterministic bots using real ADP, watch the season play out on real weekly stats, then see the best roster they could have drafted, computed with a min-cost max-flow algorithm.",
+      "highlights": [
+        "FastAPI backend, Next.js + TypeScript + Tailwind frontend, and a Python ETL from nflverse and Fantasy Football Calculator into static per-season JSON.",
+        "Launch drew 15K+ impressions and 71 link engagements."
+      ],
+      "keywords": ["Python", "FastAPI", "Next.js", "TypeScript", "Tailwind", "ETL"]
+    },
+    {
+      "name": "Home Field Advantage Explorer",
+      "url": "https://public.tableau.com/app/profile/tyler.wichman7836/viz/Home_Field_Advantage_Explorer/Dashboard1",
+      "description": "Parameter-driven Tableau dashboard analyzing 153K+ soccer matches across 27 countries to quantify home-field advantage, using SQL for data modeling and Tableau LOD expressions for the analysis.",
+      "keywords": ["SQL", "Tableau"]
+    },
+    {
+      "name": "Flight Delay Prediction - Neural Network",
+      "description": "Predicted 15+ min arrival delays using only pre-departure features; tuned probability thresholds to optimize business-relevant precision/recall trade-offs.",
+      "keywords": ["Python", "TensorFlow/Keras", "scikit-learn", "pandas"]
+    }
+  ],
+  "skills": [
+    { "name": "Technical", "keywords": ["Python", "SQL", "R", "Bloomberg Terminal", "Git/GitHub", "Pandas", "NumPy", "Scikit-learn", "Google BigQuery", "Excel (Pivot Tables, Solver)", "Database Design", "Jupyter", "Google Colab"] },
+    { "name": "Analytics", "keywords": ["Machine Learning", "Statistical Analysis", "Regression Analysis", "Classification", "Clustering", "Exploratory Data Analysis", "Data Cleaning", "Feature Engineering"] },
+    { "name": "Visualization", "keywords": ["Tableau", "Data Visualization", "Looker"] },
+    { "name": "Business", "keywords": ["Business Analytics", "Customer Segmentation", "Churn Modeling", "KPI Development", "ROI Analysis", "Marketing Analytics"] },
+    { "name": "Software Engineering", "keywords": ["TypeScript", "JavaScript", "FastAPI", "Next.js", "Tailwind", "SQLite", "GitHub Actions (CI/CD)", "REST APIs"] }
+  ],
+  "meta": {
+    "lastModified": "2026-12-17",
+    "openTo": ["Data Analyst", "Business Intelligence Analyst", "Business / Operations Analyst", "Data Scientist (entry level)", "AI Implementation / AI Strategy Analyst (entry level)"],
+    "workAuthorization": "Authorized to work in the United States; no sponsorship needed",
+    "locationPreference": "NYC-based; open to remote, hybrid, or on-site"
+  }
+}
