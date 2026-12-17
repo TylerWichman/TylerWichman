@@ -20,3 +20,7 @@ Currently a Finance Data Analyst (contract) at Bloomberg via Robert Half. Based 
 - **Visualization:** Tableau, Looker
 - **Analytics:** machine learning, regression, classification, clustering, feature engineering, churn modeling
 - **Engineering:** TypeScript, FastAPI, Next.js, SQLite, GitHub Actions, REST APIs
+
+---
+
+Machine-readable profile: [resume.json](resume.json) (JSON Resume schema) · [llms.txt](llms.txt) (plain-text summary for AI tools)
